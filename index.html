@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sotavento · Documentación</title>
+<style>
+  :root{
+    --bg:#0b131d; --bg-2:#101b28; --line:#223244; --line-2:#2d4256;
+    --ink:#e9eff6; --ink-2:#9fb0c3; --ink-3:#6a7d92;
+    --teal:#45d3c5; --teal-ink:#0b131d; --teal-dim:rgba(69,211,197,.14);
+    --amber:#f4b53f; --green:#57d97e;
+    --f-body:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --f-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  @media (prefers-color-scheme:light){
+    :root{
+      --bg:#eaeff5; --bg-2:#ffffff; --line:#d6e0ea; --line-2:#c2d1de;
+      --ink:#0c1826; --ink-2:#485c70; --ink-3:#7d8fa1;
+      --teal:#0c8f83; --teal-ink:#ffffff; --teal-dim:rgba(12,143,131,.10);
+      --amber:#a96a09; --green:#1c9a4b;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);
+    display:flex;align-items:center;justify-content:center;padding:24px;
+    background-image:radial-gradient(900px 460px at 78% -10%, var(--teal-dim), transparent 60%);
+    -webkit-font-smoothing:antialiased;}
+  .card{max-width:560px;width:100%;text-align:center}
+  .brand{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;
+    font-size:15px;margin-bottom:22px}
+  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--green);
+    box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 22%,transparent)}
+  .eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--teal);display:block;margin-bottom:14px}
+  h1{font-size:clamp(44px,11vw,72px);font-weight:800;letter-spacing:-.03em;margin:0}
+  p.sub{color:var(--ink-2);font-size:17px;margin:16px auto 0;max-width:42ch;line-height:1.55}
+  .choices{display:flex;gap:14px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+  a.btn{display:flex;flex-direction:column;gap:4px;text-decoration:none;min-width:190px;
+    padding:18px 24px;border:1px solid var(--line-2);border-radius:14px;background:var(--bg-2);
+    color:var(--ink);transition:border-color .15s, transform .15s}
+  a.btn:hover{border-color:var(--teal);transform:translateY(-2px)}
+  a.btn .lang{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+  a.btn .name{font-size:18px;font-weight:700}
+  a.btn .flag{font-size:22px}
+  .foot{margin-top:34px;font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="brand"><span class="dot"></span> Sotavento</span>
+    <span class="eyebrow">Data Science 2025 · A Industriosa</span>
+    <h1>Sotavento</h1>
+    <p class="sub">Telemetría, hardware, firmware y análisis de datos de un parque eólico experimental.
+      Elige idioma / choose your language.</p>
+    <div class="choices">
+      <a class="btn" href="es.html">
+        <span class="flag">🇪🇸</span>
+        <span class="lang">Documentación</span>
+        <span class="name">Español</span>
+      </a>
+      <a class="btn" href="en.html">
+        <span class="flag">🇬🇧</span>
+        <span class="lang">Documentation</span>
+        <span class="name">English</span>
+      </a>
+    </div>
+    <div class="foot">Asociación Tecnolóxica A Industriosa · © 2026</div>
+  </main>
+</body>
+</html>
